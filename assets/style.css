@@ -85,7 +85,7 @@ nav {
   gap: 24px;
 }
 .nav-logo { display: flex; align-items: center; min-height: 44px; }
-.nav-logo img { height: 26px; width: auto; }
+.nav-logo img { display: block; height: auto; }
 .nav-links { display: flex; align-items: center; gap: 28px; }
 .nav-links a:not(.btn) {
   display: inline-flex;
@@ -380,7 +380,7 @@ footer { border-top: 1px solid var(--ligne); padding: 40px 0; }
   gap: 24px;
 }
 .footer-logo { display: flex; min-height: 44px; align-items: center; }
-.footer-logo img { height: 24px; width: auto; }
+.footer-logo img { width: 200px; height: auto; }
 .footer-meta { font-size: 14px; }
 @media (min-width: 768px) { .footer-meta { text-align: right; } }
 
